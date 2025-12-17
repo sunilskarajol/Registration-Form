@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reg form</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1 class="heading">Course Registration form</h1>
+    <form action="">
+      <fieldset>
+        <legend>Personal details</legend>
+        <table>
+          <tr>
+            <td><label for="fname">First Name</label></td>
+            <td>
+              <input
+                type="text"
+                name="FN"
+                placeholder="arun"
+                id="fname"
+                name="fname"
+              />
+              <p>Enter your name</p>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="sname">Surname</label></td>
+            <td>
+              <input
+                type="text"
+                name="SN"
+                placeholder="patil"
+                id="sname"
+                name="sname"
+              />
+              <p>Enter your Surname</p>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="mob">Mobile Number</label></td>
+            <td>
+              <input
+                type="tel"
+                placeholder="9988776655"
+                id="mob"
+                name="mobno"
+              />
+              <p>Enter your number</p>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="email">E-mail</label></td>
+            <td>
+              <input
+                type="email"
+                placeholder="arun@gmail.com"
+                id="email"
+                name="email"
+              />
+              <p>Enter your email</p>
+              <img
+                class="valid"
+                src="https://cdn-icons-png.flaticon.com/128/14090/14090371.png"
+                alt="correct"
+              />
+              <img
+                class="invalid"
+                src="https://cdn-icons-png.flaticon.com/128/11560/11560478.png"
+                alt="Incorrect"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="password">Password</label></td>
+            <td>
+              <input type="password" id="password" name="password" />
+              <p>Enter your password</p>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="cpassword">Confirm password</label></td>
+            <td>
+              <input type="password" id="cpassword" name="cpassword" />
+              <p>ReEnter your password</p>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="dob">DOB</label></td>
+            <td>
+              <input type="date" id="dob" name="dob" />
+              <p>Enter your date of birth</p>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="">Gender</label></td>
+            <td>
+              <input type="radio" name="gender" value="male" />
+              <label for="">Male</label>
+              <input type="radio" name="gender" value="female" />
+              <label for="">Female</label>
+              <input type="radio" name="gender" value="Others" />
+              <label for="">Others</label>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="">Select country</label></td>
+            <td>
+              <select name="" id="">
+                <option value="India">India</option>
+                <option value="Russia">Russia</option>
+                <option value="Germany">Germany</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="age">Age</label></td>
+            <td>
+              <input type="number" min="18" max="65" />
+              <p>Enter your age</p>
+              <img
+                class="max"
+                src="https://cdn-icons-png.flaticon.com/128/14090/14090371.png"
+                alt="valid"
+              />
+              <img
+                class="min"
+                src="https://cdn-icons-png.flaticon.com/128/11560/11560478.png"
+                alt="invalid"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="">Upload picture</label></td>
+            <td><input type="file" /></td>
+          </tr>
+        </table>
+        <input class="reset" type="Reset" />
+      </fieldset>
+
+      <fieldset class="course-details">
+        <legend>Course Details</legend>
+
+        <div class="cd-row">
+          <label>Select Course</label>
+          <select>
+            <option>Java Full Stack</option>
+            <option>MERN Full Stack</option>
+            <option>Python Full Stack</option>
+          </select>
+        </div>
+
+        <div class="cd-row">
+          <label>Delivery Mode</label>
+          <div class="delivery">
+            <input type="radio" name="mode" id="online" />
+            <label for="online">Online</label>
+            <input type="radio" name="mode" id="offline" />
+            <label for="offline">Offline</label>
+          </div>
+        </div>
+
+        <div class="cd-row">
+          <label>Comments</label>
+          <textarea rows="4"></textarea>
+        </div>
+
+        <div class="cd-row">
+          <label></label>
+          <input class="submit" type="submit" />
+        </div>
+      </fieldset>
+    </form>
+  </body>
+</html>

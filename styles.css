@@ -1,0 +1,172 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: black;
+  color: white;
+}
+.heading {
+  text-align: center;
+  margin: 25px auto;
+  border: 2px solid #4aa8e2;
+  width: 500px;
+  border-radius: 20px;
+  border-width: 5px;
+  padding: 25px 25px;
+  background-color: rgb(4, 52, 118);
+  color: white;
+  box-shadow: 90px 90px 500px #003556;
+}
+form {
+  margin: 15px auto;
+  width: 500px;
+}
+fieldset {
+  padding: 25px;
+  border: 2px solid #4a90e2;
+  border-radius: 20px;
+}
+legend {
+  border: 2px solid skyblue;
+  border-radius: 10px;
+  padding: 5px 10px;
+  background-color: rgb(4, 52, 118);
+  color: white;
+}
+table {
+  width: 100%;
+  border-radius: 0px;
+}
+td {
+  padding: 12px 8px;
+}
+label {
+  color: rgb(255, 204, 0);
+  font-size: 15px;
+  font-weight: 900;
+}
+input,
+textarea,
+select {
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 15px;
+  border: 2px solid #4a90e2;
+  background-color: #003556;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+input[type="number"] {
+  width: 100%;
+  background: linear-gradient(135deg, #2c5364, #203a43);
+  color: #ffffff;
+  font-weight: 600;
+  border: 2px solid #4a90e2;
+}
+
+p {
+  background-color: aqua;
+  padding: 7px;
+  border-radius: 10px;
+  margin-top: 5px;
+  font-weight: 700;
+  display: none;
+}
+
+input:focus + p {
+  display: block;
+}
+
+.valid,
+.invalid {
+  height: 30px;
+  width: 30px;
+  display: none;
+}
+
+input[type="email"]:focus:valid ~ img.valid {
+  display: inline;
+}
+
+input[type="email"]:focus:invalid ~ img.invalid {
+  display: inline;
+}
+
+input[type="radio"]:checked {
+  height: 20px;
+  width: 20px;
+}
+
+input[type="radio"]:checked + label {
+  color: aqua;
+  font-weight: 900;
+  font-size: 20px;
+}
+.max,
+.min {
+  height: 30px;
+  width: 30px;
+  display: none;
+}
+input[type="number"]:focus:in-range ~ img.max {
+  display: inline;
+}
+input[type="number"]:focus:out-of-range ~ img.min {
+  display: inline;
+}
+
+.reset {
+  border: 2px solid #4a90e2;
+  background-color: #003556;
+  color: white;
+  font-weight: 700;
+}
+.course {
+  margin-top: 10px;
+}
+.submit {
+  border: 2px solid #4a90e2;
+  background-color: #003556;
+  color: white;
+  font-weight: 700;
+}
+
+.course-details {
+  margin-top: 30px;
+}
+
+.cd-row {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.cd-row select,
+.cd-row textarea {
+  width: 100%;
+}
+
+.delivery {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.delivery label {
+  font-size: 15px;
+  font-weight: 700;
+  color: rgb(255, 204, 0);
+  cursor: pointer;
+}
+
+.delivery input[type="radio"]:checked + label {
+  color: aqua;
+  font-size: 20px;
+  font-weight: 900;
+}
